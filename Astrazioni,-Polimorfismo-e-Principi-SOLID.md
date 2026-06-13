@@ -25,20 +25,36 @@ Esempi principali:
 
 Questo consente di estendere il sistema aggiungendo nuove tipologie senza modificare la logica esistente.
 
+## Sistema dei modificatori (Modifier System)
+
+Un elemento centrale dell’estendibilità del sistema è il sistema di modificatori, utilizzato per alterare dinamicamente le statistiche del personaggio.
+
+I modificatori sono rappresentati da una struttura polimorfica:
+
+- AtkModifier → incrementa il valore di attacco
+- DefModifier → incrementa il valore di difesa
+
+Le armi e le armature contengono liste di modificatori che vengono applicati in fase di equipaggiamento.
+
+Questo approccio permette di:
+
+- evitare logiche hardcoded sugli item
+- combinare effetti diversi in modo modulare
+- estendere facilmente il sistema (es. future aggiunte come SpeedModifier o CritModifier)
+
 ## Principi SOLID applicati
 
 Nel progetto sono stati applicati implicitamente diversi principi SOLID:
 
 - S (Single Responsibility): ogni classe ha un ruolo ben definito (es. Loader, Manager, Controller)
-- O (Open/Closed): il sistema è aperto all’estensione (nuovi item o skill) senza modificare la logica esistente
-- L (Liskov Substitution): le sottoclassi di Item possono essere utilizzate senza alterare il comportamento del sistema
-- D (Dependency Inversion): i controller dipendono da astrazioni e manager, non da implementazioni concrete
-
+- O (Open/Closed): nuovi item, skill o modificatori possono essere aggiunti senza modificare la logica esistente
+- L (Liskov Substitution): le sottoclassi di Item e Modifier sono intercambiabili con le loro superclassi
+- D (Dependency Inversion): i controller dipendono da manager e astrazioni, non da implementazioni concrete
 ## Benefici architetturali
 
 L’uso combinato di astrazione e polimorfismo ha permesso di ottenere:
 
 - codice più modulare e riutilizzabile
-- riduzione delle dipendenze tra componenti
-- facilità nell’aggiunta di nuove funzionalità (nuovi item, skill o nemici)
-- maggiore chiarezza nella separazione delle responsabilità
+- facilità di espansione del sistema di gioco
+- separazione chiara tra logica e dati
+- riduzione della complessità nei controller e nei manager
