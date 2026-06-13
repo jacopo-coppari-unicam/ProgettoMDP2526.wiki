@@ -37,6 +37,6 @@ Le guide e le relazioni tecniche sono strutturate all'interno dei seguenti macro
 
 ### 4. Ciclo di Vita del Progetto e Metodologie
 * [Strategia di Espansione e Configurazione](https://github.com/jacopo-coppari-unicam/ProgettoMDP2526/wiki/Strategia-di-Espansione-e-Configurazione) – Istruzioni per l'inserimento di nuovi elementi di gioco (armi, nemici, skill) agendo esclusivamente sui file esterni.
-* Diario di Sviluppo, Bug e Soluzioni – Registro delle problematiche tecniche affrontate (gestione dell'equipaggiamento, sincronizzazione dei flussi) e relative correzioni.
+* [Diario di Sviluppo, Bug e Soluzioni](https://github.com/jacopo-coppari-unicam/ProgettoMDP2526/wiki/Diario-di-Sviluppo,-Bug-Critici-e-Soluzioni) – Registro delle problematiche tecniche affrontate (gestione dell'equipaggiamento, sincronizzazione dei flussi) e relative correzioni.
 * Supporto Tecnologico e Uso dell'AI – Documentazione dell'attività di code cleaning, ottimizzazione logica e standardizzazione dei Javadoc tramite intelligenza artificiale.
 * Strumenti di Sviluppo ed Evoluzioni Future – Elenco degli strumenti software impiegati (controllo versione, automazione) e delle possibili estensioni future del codice.
