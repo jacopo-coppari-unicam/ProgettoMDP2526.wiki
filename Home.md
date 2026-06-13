@@ -24,7 +24,7 @@ Le componenti core includono moduli per il tracciamento dinamico delle statistic
 Le guide e le relazioni tecniche sono strutturate all'interno dei seguenti macro-argomenti:
 
 ### 1. Specifica Funzionale e di Gameplay
-* Meccaniche di Gioco e Flussi – Approfondimento sul ciclo dei turni, sulle regole di interazione con l'inventario e sulla gestione dei consumabili.
+* [Meccaniche di Gioco e Flussi](https://github.com/jacopo-coppari-unicam/ProgettoMDP2526/wiki/Meccaniche-di-Gioco-e-Flussi-Operativi) – Approfondimento sul ciclo dei turni, sulle regole di interazione con l'inventario e sulla gestione dei consumabili.
 
 ### 2. Design dell'Architettura del Software
 * Modello Architetturale e Controller – Analisi del pattern MVC e del coordinamento centralizzato attuato dal MainDashboardController sulle viste collegate.
