@@ -10,13 +10,6 @@ L'applicazione si configura come un motore di gioco strategico per simulazioni d
 
 Le componenti core includono moduli per il tracciamento dinamico delle statistiche dell'eroe, un sistema di calcolo dei modificatori per armi e armature, e un gestore della persistenza per il salvataggio dello stato di avanzamento in formato JSON tramite algoritmi di risoluzione dei percorsi cross-platform.
 
-### Riferimenti Accademici
-* Candidato: Jacopo Coppari
-* Istituzione: Università di Camerino (UNICAM)
-* Ambito didattico: Metodologie di Progettazione del Software
-* Sessione di riferimento: Anno Accademico 2025/2026
-* Codice Matricola: 125571
-
 ---
 
 ## Organizzazione della Documentazione
