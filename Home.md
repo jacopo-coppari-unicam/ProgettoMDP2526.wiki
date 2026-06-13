@@ -33,7 +33,7 @@ Le guide e le relazioni tecniche sono strutturate all'interno dei seguenti macro
 
 ### 3. Gestione dei Dati e Interfaccia
 * [Persistenza e Serializzazione JSON](https://github.com/jacopo-coppari-unicam/ProgettoMDP2526/wiki/Persistenza-e-Serializzazione-JSON) – Studio dei flussi di I/O per il salvataggio dei profili e della gestione flessibile dei path su disco.
-* Sviluppo del Layout e Interfaccia Grafica – Mappatura dei nodi FXML, delle finestre di dialogo modali e del sistema di aggiornamento reattivo.
+* [Sviluppo del Layout e Interfaccia Grafica](https://github.com/jacopo-coppari-unicam/ProgettoMDP2526/wiki/Sviluppo-del-Layout-e-Interfaccia-Grafica) – Mappatura dei nodi FXML, delle finestre di dialogo modali e del sistema di aggiornamento reattivo.
 
 ### 4. Ciclo di Vita del Progetto e Metodologie
 * Strategia di Espansione e Configurazione – Istruzioni per l'inserimento di nuovi elementi di gioco (armi, nemici, skill) agendo esclusivamente sui file esterni.
