@@ -48,3 +48,104 @@ Il flusso principale del sistema è il seguente:
 - Refresh delle view tramite il MainDashboardController
 
 Questo garantisce una separazione chiara tra input utente, logica di gioco e rappresentazione grafica.
+
+
+# Struttura dei Package
+```bash +---java
+¦   +---it
+¦       +---unicam
+¦           +---cs
+¦               +---mpgc
+¦                   +---rpg125571
+¦                       ¦   App.java
+¦                       ¦   
+¦                       +---logic
+¦                       ¦   ¦   InventoryManager.java
+¦                       ¦   ¦   LootChance.java
+¦                       ¦   ¦   SaveManager.java
+¦                       ¦   ¦   
+¦                       ¦   +---battle
+¦                       ¦           BattleManager.java
+¦                       ¦           EnemyManager.java
+¦                       ¦           
+¦                       +---model
+¦                       ¦   +---character
+¦                       ¦   ¦       Damageable.java
+¦                       ¦   ¦       Enemy.java
+¦                       ¦   ¦       GameCharacter.java
+¦                       ¦   ¦       Inventory.java
+¦                       ¦   ¦       Player.java
+¦                       ¦   ¦       Stats.java
+¦                       ¦   ¦       
+¦                       ¦   +---enums
+¦                       ¦   ¦       BattleState.java
+¦                       ¦   ¦       Element.java
+¦                       ¦   ¦       EnemyType.java
+¦                       ¦   ¦       EquipmentSlot.java
+¦                       ¦   ¦       ItemType.java
+¦                       ¦   ¦       
+¦                       ¦   +---item
+¦                       ¦   ¦   ¦   AbstractItem.java
+¦                       ¦   ¦   ¦   Consumable.java
+¦                       ¦   ¦   ¦   Equipable.java
+¦                       ¦   ¦   ¦   Equipment.java
+¦                       ¦   ¦   ¦   Item.java
+¦                       ¦   ¦   ¦   
+¦                       ¦   ¦   +---itemtype
+¦                       ¦   ¦           Armor.java
+¦                       ¦   ¦           Material.java
+¦                       ¦   ¦           Potion.java
+¦                       ¦   ¦           Weapon.java
+¦                       ¦   ¦           
+¦                       ¦   +---modifier
+¦                       ¦   ¦       AtkModifier.java
+¦                       ¦   ¦       DefModifier.java
+¦                       ¦   ¦       MaxHpModifier.java
+¦                       ¦   ¦       Modifier.java
+¦                       ¦   ¦       ModifierSource.java
+¦                       ¦   ¦       ModifierSystem.java
+¦                       ¦   ¦       TemporaryModifier.java
+¦                       ¦   ¦       
+¦                       ¦   +---skill
+¦                       ¦           AbstractSkill.java
+¦                       ¦           AttackSkill.java
+¦                       ¦           DamageSkill.java
+¦                       ¦           HealingSkill.java
+¦                       ¦           HealSkill.java
+¦                       ¦           PlayerSkill.java
+¦                       ¦           Skill.java
+¦                       ¦           SkillLoadout.java
+¦                       ¦           
+¦                       +---storage
+¦                       ¦       BossLoader.java
+¦                       ¦       EnemyLoader.java
+¦                       ¦       ItemLoader.java
+¦                       ¦       PlayerDeserializer.java
+¦                       ¦       PlayerSerializer.java
+¦                       ¦       SkillLoader.java
+¦                       ¦       
+¦                       +---view
+¦                               CharacterController.java
+¦                               CombatController.java
+¦                               InventoryController.java
+¦                               MainDashboardController.java
+¦                               SaveSystemController.java
+¦                               SkillController.java
+¦                               StatusController.java
+¦                               
++---resources
+    ¦   boss.json
+    ¦   character_view.fxml
+    ¦   combat_view.fxml
+    ¦   enemies.json
+    ¦   inventory_view.fxml
+    ¦   items.json
+    ¦   main_view.fxml
+    ¦   savesystem_view.fxml
+    ¦   skills.json
+    ¦   skill_view.fxml
+    ¦   status_view.fxml
+    ¦   
+    +---resources
+            player_save.json
+```
