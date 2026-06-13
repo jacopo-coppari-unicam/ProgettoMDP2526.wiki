@@ -29,7 +29,7 @@ Le guide e le relazioni tecniche sono strutturate all'interno dei seguenti macro
 ### 2. Design dell'Architettura del Software
 * [Modello Architetturale e Controller](https://github.com/jacopo-coppari-unicam/ProgettoMDP2526/wiki/Modello-Architetturale-e-Controller) – Analisi del pattern MVC e del coordinamento centralizzato attuato dal MainDashboardController sulle viste collegate.
 * [Struttura Dati e Separazione dei Ruoli](https://github.com/jacopo-coppari-unicam/ProgettoMDP2526/wiki/Struttura-Dati-e-Separazione-dei-Ruoli) – Esame delle responsabilità dei sottosistemi (Manager logici e Loader di configurazione).
-* [Astrazioni, Polimorfismo e Principi SOLID](https://github.com/jacopo-coppari-unicam/ProgettoMDP2526/wiki/Struttura-Dati-e-Separazione-dei-Ruoli) – Relazione tecnica sull'estendibilità del codice tramite interfacce e disaccoppiamento logico.
+* [Astrazioni, Polimorfismo e Principi SOLID](https://github.com/jacopo-coppari-unicam/ProgettoMDP2526/wiki/Astrazioni,-Polimorfismo-e-Principi-SOLID) – Relazione tecnica sull'estendibilità del codice tramite interfacce e disaccoppiamento logico.
 
 ### 3. Gestione dei Dati e Interfaccia
 * [Persistenza e Serializzazione JSON](https://github.com/jacopo-coppari-unicam/ProgettoMDP2526/wiki/Persistenza-e-Serializzazione-JSON) – Studio dei flussi di I/O per il salvataggio dei profili e della gestione flessibile dei path su disco.
