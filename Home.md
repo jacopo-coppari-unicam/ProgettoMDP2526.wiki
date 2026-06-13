@@ -27,7 +27,7 @@ Le guide e le relazioni tecniche sono strutturate all'interno dei seguenti macro
 * [Meccaniche di Gioco e Flussi](https://github.com/jacopo-coppari-unicam/ProgettoMDP2526/wiki/Meccaniche-di-Gioco-e-Flussi-Operativi) – Approfondimento sul ciclo dei turni, sulle regole di interazione con l'inventario e sulla gestione dei consumabili.
 
 ### 2. Design dell'Architettura del Software
-* Modello Architetturale e Controller – Analisi del pattern MVC e del coordinamento centralizzato attuato dal MainDashboardController sulle viste collegate.
+* [Modello Architetturale e Controller](https://github.com/jacopo-coppari-unicam/ProgettoMDP2526/wiki/Modello-Architetturale-e-Controller) – Analisi del pattern MVC e del coordinamento centralizzato attuato dal MainDashboardController sulle viste collegate.
 * Struttura Dati e Separazione dei Ruoli – Esame delle responsabilità dei sottosistemi (Manager logici e Loader di configurazione).
 * Astrazioni, Polimorfismo e Principi SOLID – Relazione tecnica sull'estendibilità del codice tramite interfacce e disaccoppiamento logico.
 
